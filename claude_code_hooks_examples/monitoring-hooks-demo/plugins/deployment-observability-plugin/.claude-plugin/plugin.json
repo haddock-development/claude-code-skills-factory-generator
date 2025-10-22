@@ -1,0 +1,14 @@
+{
+  "name": "deployment-observability-plugin",
+  "description": "Plugin wrapper for the deployment observability coordinator workflow",
+  "version": "1.0.0",
+  "author": {
+    "name": "Example Team"
+  },
+  "commands": [
+    "commands/deployment-observability.md"
+  ],
+  "skills": [
+    "skills/deployment-observability-coordinator"
+  ]
+}

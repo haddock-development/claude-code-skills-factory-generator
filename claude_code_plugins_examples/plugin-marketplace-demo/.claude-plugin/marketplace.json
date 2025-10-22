@@ -1,0 +1,14 @@
+{
+  "name": "example-marketplace",
+  "owner": {
+    "name": "Example Org",
+    "email": "devtools@example.org"
+  },
+  "plugins": [
+    {
+      "name": "deployment-observability-plugin",
+      "source": "../claude_code_hooks_examples/monitoring-hooks-demo/plugins/deployment-observability-plugin",
+      "description": "Deployment monitoring plugin demo"
+    }
+  ]
+}

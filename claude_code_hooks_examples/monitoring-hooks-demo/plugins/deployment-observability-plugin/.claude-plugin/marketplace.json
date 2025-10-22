@@ -1,0 +1,13 @@
+{
+  "name": "local-deployment-observability-marketplace",
+  "owner": {
+    "name": "Example Team"
+  },
+  "plugins": [
+    {
+      "name": "deployment-observability-plugin",
+      "source": "./deployment-observability-plugin",
+      "description": "Local plugin for deployment observability"
+    }
+  ]
+}

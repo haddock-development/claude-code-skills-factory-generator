@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(zip:*)",
+      "Bash(nginx:alpine)",
+      "Bash(curl:*)",
+      "Bash(python:3.9-alpine )",
+      "Bash(sh -c \"echo ''Batch processor started'' && sleep 30 && echo ''Batch processor completed''\")"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
